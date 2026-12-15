@@ -37,10 +37,12 @@ indeks pasangannya — dua sel dengan angka sama saling terhubung), `#`=dinding 
 ```
 agent_ai_bfs/
 ├── maze_env.py      # Environment: grid, generator maze random, portal, parser maze custom, sensor
-├── agent.py         # Agent: knowledge base + BFS murni (navigasi & eksplorasi) + efek teleport
-├── visualize.py      # Render PNG hasil akhir + animasi GIF proses eksplorasi
-├── main.py          # CLI: jalankan simulasi end-to-end
-├── contoh_maze.txt  # Contoh format maze custom (opsional)
+├── agent.py              # Agent: knowledge base + BFS murni (navigasi & eksplorasi) + efek teleport
+├── visualize.py          # Render PNG hasil akhir + animasi GIF proses eksplorasi
+├── experiment_utils.py   # Helper penomoran folder percobaan otomatis & rekap CSV
+├── main.py               # CLI: jalankan 1 simulasi (otomatis lanjut folder percobaan_XXX)
+├── batch_run.py          # CLI: jalankan banyak simulasi paralel (mis. 200x)
+├── contoh_maze.txt       # Contoh format maze custom (opsional)
 ├── requirements.txt
 └── output/          # Hasil visualisasi (dibuat otomatis)
 ```
@@ -57,14 +59,17 @@ python main.py --fully-observable                # bandingkan dgn Fully Observab
 python main.py --portals 0                       # matikan gimmick teleport
 ```
 
-Semua opsi: `python main.py --help`. Output: trace langkah di terminal, peta pengetahuan
-agent (ASCII), `output/hasil_akhir.png`, dan (jika `--animate`) `output/simulasi.gif`.
+Semua opsi: `python main.py --help`. Setiap kali `main.py` dijalankan, hasilnya otomatis
+disimpan ke folder percobaan berikutnya (`output/percobaan_001/`, `percobaan_002/`, dst.)
+berisi `hasil_akhir.png`, `simulasi.gif` (pakai `--no-gif` jika ingin dilewati),
+`maze.txt`, dan `log.txt`, serta ditambahkan ke `output/ringkasan.csv`.
 
 ## Batch Banyak Percobaan (mis. 200x) — `batch_run.py`
 
 ```bash
-python batch_run.py --n 200 --clean               # 200 percobaan, maze beda-beda, paralel
-python batch_run.py --n 200 --clean --vary-size   # ukuran maze & jumlah item ikut diacak
+python batch_run.py --n 200 --clean               # mulai baru: percobaan_001..200
+python batch_run.py --n 1                         # lanjut buat 1 folder berikutnya (mis. percobaan_201)
+python batch_run.py --n 200 --vary-size           # lanjut & acak ukuran maze/item
 python batch_run.py --n 20 --no-gif               # cepat, tanpa GIF
 ```
 

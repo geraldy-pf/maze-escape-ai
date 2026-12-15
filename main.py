@@ -3,51 +3,45 @@ main.py
 =======
 Entry point simulasi "Maze Escape & Item Collector Agent Berbasis BFS".
 
+Setiap kali dijalankan, hasil otomatis disimpan ke folder percobaan berikutnya
+(`output/percobaan_001/`, `percobaan_002/`, dst.) berisi `hasil_akhir.png`,
+`simulasi.gif`, `maze.txt`, dan `log.txt`, serta dicatat ke `output/ringkasan.csv`.
+
 Contoh pemakaian:
     python main.py
     python main.py --rows 12 --cols 12 --items 6 --seed 42 --animate
     python main.py --maze-file contoh_maze.txt --animate
     python main.py --fully-observable        # eksperimen: matikan Partially Observable
     python main.py --portals 0               # matikan gimmick teleport portal
+    python main.py --no-gif                  # lewati pembuatan GIF agar lebih cepat
 """
 
 import argparse
 import os
 import random
+import time
 
-from maze_env import MazeEnvironment, generate_random_maze, load_maze_from_text, place_portals
+from maze_env import (
+    MazeEnvironment,
+    generate_random_maze,
+    load_maze_from_text,
+    place_portals,
+    validate_maze,
+)
 from agent import MazeAgent
-from visualize import plot_final_result, make_animation
+from experiment_utils import (
+    append_summary_row,
+    fingerprint,
+    known_map_text,
+    load_summary_history,
+    next_experiment_number,
+    save_experiment_outputs,
+)
 
 
 def print_known_map(agent, env):
-    """Representasi teks sederhana dari peta yang SUDAH diketahui agent saat ini.
-    Angka (0-9) = sel portal diketahui, menunjukkan indeks pasangannya (portal
-    dua arah -- dua sel dengan angka sama = satu pasang, saling terhubung)."""
-    lines = []
-    for r in range(env.rows):
-        row = ""
-        for c in range(env.cols):
-            cell = (r, c)
-            if cell == agent.pos:
-                row += "A"
-            elif cell == env.start:
-                row += "S"
-            elif cell == agent.known_exit:
-                row += "E"
-            elif cell in agent.known_items - agent.collected_items:
-                row += "*"
-            elif cell in agent.known_portals:
-                pid = agent.known_portals[cell]
-                row += str(pid % 10)
-            elif agent.known_map.get(cell) == "wall":
-                row += "#"
-            elif agent.known_map.get(cell) == "free":
-                row += "."
-            else:
-                row += " "  # belum pernah tersensor
-        lines.append(row)
-    print("\n".join(lines))
+    """Cetak representasi teks peta yang SUDAH diketahui agent saat ini."""
+    print(known_map_text(agent, env))
 
 
 def build_parser():
@@ -66,23 +60,57 @@ def build_parser():
                     help="path file teks maze custom (#/./S/E/I/1-9), menggantikan maze random")
     p.add_argument("--fully-observable", action="store_true",
                     help="eksperimen: paksa agent langsung tahu seluruh peta (vision radius maksimum)")
-    p.add_argument("--animate", action="store_true", help="simpan juga animasi GIF proses eksplorasi")
-    p.add_argument("--outdir", type=str, default="output", help="folder output gambar/gif")
+    p.add_argument("--animate", action="store_true",
+                    help="buat animasi GIF (aktif otomatis kecuali --no-gif dipakai)")
+    p.add_argument("--no-gif", action="store_true", help="lewati pembuatan animasi GIF")
+    p.add_argument("--outdir", type=str, default="output", help="folder utama output percobaan")
     return p
 
 
-def main():
-    args = build_parser().parse_args()
-    rng = random.Random(args.seed)
-
-    if args.maze_file:
-        with open(args.maze_file, "r", encoding="utf-8") as f:
-            grid, start, exit_pos, items, portal_pairs = load_maze_from_text(f.read())
-    else:
+def _generate_unique_maze(args, seen_fps, start_seed):
+    seed = start_seed
+    while True:
+        rng = random.Random(seed)
         grid, start, exit_pos, items = generate_random_maze(
             args.rows, args.cols, args.items, rng=rng, loop_factor=args.loop
         )
         portal_pairs = place_portals(grid, start, exit_pos, items, args.portals, rng=rng)
+        ok, _ = validate_maze(grid, start, exit_pos, items, portal_pairs)
+        fp = fingerprint(grid, start, exit_pos, items, portal_pairs)
+        if ok and fp not in seen_fps:
+            return grid, start, exit_pos, items, portal_pairs, seed, fp
+        seed += 1
+
+
+def main():
+    t0 = time.time()
+    args = build_parser().parse_args()
+
+    os.makedirs(args.outdir, exist_ok=True)
+    no = next_experiment_number(args.outdir)
+    _, seen_fps, max_seed = load_summary_history(args.outdir)
+
+    if args.maze_file:
+        with open(args.maze_file, "r", encoding="utf-8") as f:
+            grid, start, exit_pos, items, portal_pairs = load_maze_from_text(f.read())
+        seed_label = "custom"
+        logical_rows = (len(grid) - 1) // 2
+        logical_cols = (len(grid[0]) - 1) // 2
+        fp = fingerprint(grid, start, exit_pos, items, portal_pairs)
+    elif args.seed is not None:
+        rng = random.Random(args.seed)
+        grid, start, exit_pos, items = generate_random_maze(
+            args.rows, args.cols, args.items, rng=rng, loop_factor=args.loop
+        )
+        portal_pairs = place_portals(grid, start, exit_pos, items, args.portals, rng=rng)
+        seed_label = args.seed
+        logical_rows, logical_cols = args.rows, args.cols
+        fp = fingerprint(grid, start, exit_pos, items, portal_pairs)
+    else:
+        grid, start, exit_pos, items, portal_pairs, seed_label, fp = _generate_unique_maze(
+            args, seen_fps, max(max_seed + 1, no)
+        )
+        logical_rows, logical_cols = args.rows, args.cols
 
     env = MazeEnvironment(grid, start, exit_pos, items, portal_pairs=portal_pairs)
     vision_radius = (env.rows + env.cols) if args.fully_observable else args.vision
@@ -92,8 +120,9 @@ def main():
                      if env.portal_pairs else "belum ada")
 
     print("=" * 62)
-    print(" SIMULASI: Maze Escape & Item Collector Agent (BFS)")
+    print(f" SIMULASI PERCOBAAN #{no}: Maze Escape & Item Collector (BFS)")
     print("=" * 62)
+    print(f" Seed                 : {seed_label}")
     print(f" Ukuran grid aktual   : {env.rows} x {env.cols}")
     print(f" Jumlah item          : {env.total_items}")
     print(f" Start -> Exit        : {env.start} -> {env.exit_pos}")
@@ -124,15 +153,30 @@ def main():
     print("\n Peta yang diketahui agent pada akhir simulasi:")
     print_known_map(agent, env)
 
-    os.makedirs(args.outdir, exist_ok=True)
-    final_png = os.path.join(args.outdir, "hasil_akhir.png")
-    plot_final_result(env, agent, final_png)
-    print(f"\n Visualisasi akhir disimpan di: {final_png}")
+    folder = os.path.join(args.outdir, f"percobaan_{no:03d}")
+    make_gif = not args.no_gif
+    png_path, gif_path, summary_row = save_experiment_outputs(
+        folder=folder,
+        no=no,
+        seed=seed_label,
+        logical_rows=logical_rows,
+        logical_cols=logical_cols,
+        env=env,
+        agent=agent,
+        status=status,
+        n_steps=n_steps,
+        fully_observable=args.fully_observable,
+        fp=fp,
+        make_gif=make_gif,
+        t_start=t0,
+    )
+    csv_path = append_summary_row(args.outdir, summary_row)
 
-    if args.animate:
-        gif_path = os.path.join(args.outdir, "simulasi.gif")
-        make_animation(env, agent, gif_path)
-        print(f" Animasi proses eksplorasi disimpan di: {gif_path}")
+    print(f"\n Folder percobaan      : {folder}")
+    print(f" Visualisasi akhir     : {png_path}")
+    if gif_path:
+        print(f" Animasi eksplorasi    : {gif_path}")
+    print(f" Rekap diperbarui      : {csv_path}")
 
 
 if __name__ == "__main__":

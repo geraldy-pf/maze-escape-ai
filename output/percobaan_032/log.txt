@@ -1,238 +1,229 @@
 PERCOBAAN 32
-Seed            : 32
-Sidik jari maze : 27abd2809f6eb7b14715a7de29442353def50578
+Seed            : 52
+Sidik jari maze : db499f207801a00d61f4a361694668b1664ebe4d
 Ukuran logis    : 10 x 10 (grid aktual 21 x 21)
 Jumlah item     : 5
 Portal          : 2 pasang
-Start -> Exit   : (1, 1) -> (15, 5)
+Start -> Exit   : (1, 1) -> (9, 15)
 Observability   : Partially (radius 1)
 ------------------------------------------------------------
-Langkah    1 -> (2, 1) | aksi: eksplorasi
-Langkah    2 -> (3, 1) | aksi: eksplorasi
-Langkah    3 -> (4, 1) | aksi: eksplorasi
-Langkah    4 -> (5, 1) | aksi: eksplorasi
-Langkah    5 -> (6, 1) | aksi: eksplorasi
-Langkah    6 -> (7, 1) | aksi: eksplorasi
-Langkah    7 -> (7, 2) | aksi: eksplorasi
-Langkah    8 -> (7, 3) | aksi: eksplorasi
-Langkah    9 -> (7, 4) | aksi: eksplorasi
-Langkah   10 -> (7, 5) | aksi: eksplorasi
-Langkah   11 -> (6, 5) | aksi: eksplorasi
+Langkah    1 -> (1, 2) | aksi: eksplorasi
+Langkah    2 -> (1, 3) | aksi: eksplorasi
+Langkah    3 -> (2, 3) | aksi: eksplorasi
+Langkah    4 -> (3, 3) | aksi: eksplorasi
+Langkah    5 -> (3, 4) | aksi: eksplorasi
+Langkah    6 -> (3, 5) | aksi: ambil_item
+Langkah    7 -> (3, 6) | aksi: eksplorasi
+Langkah    8 -> (3, 7) | aksi: eksplorasi
+Langkah    9 -> (4, 7) | aksi: eksplorasi
+Langkah   10 -> (5, 7) | aksi: eksplorasi
+Langkah   11 -> (5, 6) | aksi: eksplorasi
 Langkah   12 -> (5, 5) | aksi: eksplorasi
 Langkah   13 -> (5, 4) | aksi: eksplorasi
 Langkah   14 -> (5, 3) | aksi: eksplorasi
-Langkah   15 -> (4, 3) | aksi: eksplorasi
-Langkah   16 -> (3, 3) | aksi: eksplorasi
-Langkah   17 -> (2, 3) | aksi: eksplorasi
-Langkah   18 -> (1, 3) | aksi: eksplorasi
-Langkah   19 -> (1, 4) | aksi: eksplorasi
-Langkah   20 -> (1, 5) | aksi: eksplorasi
-Langkah   21 -> (1, 6) | aksi: eksplorasi
-Langkah   22 -> (1, 7) | aksi: eksplorasi
-Langkah   23 -> (1, 8) | aksi: eksplorasi
-Langkah   24 -> (1, 9) | aksi: eksplorasi
-Langkah   25 -> (2, 9) | aksi: eksplorasi
-Langkah   26 -> (3, 9) | aksi: eksplorasi
-Langkah   27 -> (3, 10) | aksi: eksplorasi
-Langkah   28 -> (3, 11) | aksi: eksplorasi
-Langkah   29 -> (3, 12) | aksi: eksplorasi
-Langkah   30 -> (3, 13) | aksi: eksplorasi
-Langkah   31 -> (4, 13) | aksi: eksplorasi
-Langkah   32 -> (5, 13) | aksi: eksplorasi
-Langkah   33 -> (5, 12) | aksi: eksplorasi
-Langkah   34 -> (5, 11) | aksi: eksplorasi
-Langkah   35 -> (6, 11) | aksi: eksplorasi
-Langkah   36 -> (7, 11) | aksi: eksplorasi
-Langkah   37 -> (7, 12) | aksi: eksplorasi
-Langkah   38 -> (7, 13) | aksi: eksplorasi
-Langkah   39 -> (8, 13) | aksi: eksplorasi
-Langkah   40 -> (9, 13) | aksi: ambil_item
-Langkah   41 -> (9, 14) | aksi: eksplorasi
-Langkah   42 -> (9, 15) | aksi: eksplorasi
-Langkah   43 -> (8, 15) | aksi: eksplorasi
-Langkah   44 -> (7, 15) | aksi: eksplorasi
-Langkah   45 -> (7, 16) | aksi: eksplorasi
-Langkah   46 -> (7, 17) | aksi: eksplorasi
-Langkah   47 -> (7, 18) | aksi: eksplorasi
-Langkah   48 -> (7, 19) | aksi: eksplorasi
-Langkah   49 -> (6, 19) | aksi: eksplorasi
-Langkah   50 -> (5, 19) | aksi: eksplorasi
-Langkah   51 -> (4, 19) | aksi: eksplorasi
-Langkah   52 -> (3, 19) | aksi: eksplorasi
-Langkah   53 -> (2, 19) | aksi: eksplorasi
-Langkah   54 -> (1, 19) | aksi: eksplorasi
-Langkah   55 -> (1, 18) | aksi: eksplorasi
-Langkah   56 -> (1, 17) | aksi: eksplorasi
-Langkah   57 -> (2, 17) | aksi: eksplorasi
-Langkah   58 -> (3, 17) | aksi: eksplorasi
-Langkah   59 -> (4, 17) | aksi: eksplorasi
-Langkah   60 -> (5, 17) | aksi: eksplorasi
-Langkah   61 -> (4, 17) | aksi: eksplorasi
-Langkah   62 -> (3, 17) | aksi: eksplorasi
-Langkah   63 -> (3, 16) | aksi: eksplorasi
-Langkah   64 -> (3, 15) | aksi: eksplorasi
-Langkah   65 -> (2, 15) | aksi: eksplorasi
-Langkah   66 -> (1, 15) | aksi: eksplorasi
-Langkah   67 -> (1, 14) | aksi: eksplorasi
-Langkah   68 -> (1, 13) | aksi: ambil_item
-Langkah   69 -> (1, 12) | aksi: eksplorasi
-Langkah   70 -> (1, 11) | aksi: eksplorasi
-Langkah   71 -> (1, 12) | aksi: eksplorasi
-Langkah   72 -> (1, 13) | aksi: eksplorasi
-Langkah   73 -> (1, 14) | aksi: eksplorasi
-Langkah   74 -> (1, 15) | aksi: eksplorasi
-Langkah   75 -> (1, 16) | aksi: eksplorasi
-Langkah   76 -> (1, 15) | aksi: eksplorasi
-Langkah   77 -> (2, 15) | aksi: eksplorasi
-Langkah   78 -> (3, 15) | aksi: eksplorasi
-Langkah   79 -> (4, 15) | aksi: eksplorasi
-Langkah   80 -> (3, 15) | aksi: eksplorasi
-Langkah   81 -> (3, 16) | aksi: eksplorasi
-Langkah   82 -> (3, 17) | aksi: eksplorasi
-Langkah   83 -> (4, 17) | aksi: eksplorasi
-Langkah   84 -> (5, 17) | aksi: eksplorasi
-Langkah   85 -> (5, 18) | aksi: eksplorasi
-Langkah   86 -> (5, 19) | aksi: eksplorasi
-Langkah   87 -> (6, 19) | aksi: eksplorasi
-Langkah   88 -> (7, 19) | aksi: eksplorasi
-Langkah   89 -> (8, 19) | aksi: eksplorasi
-Langkah   90 -> (9, 19) | aksi: eksplorasi
-Langkah   91 -> (9, 18) | aksi: eksplorasi
-Langkah   92 -> (9, 17) | aksi: eksplorasi
-Langkah   93 -> (10, 17) | aksi: eksplorasi
-Langkah   94 -> (11, 17) | aksi: eksplorasi
-Langkah   95 -> (12, 17) | aksi: eksplorasi
-Langkah   96 -> (13, 17) | aksi: eksplorasi
-Langkah   97 -> (13, 18) | aksi: eksplorasi
-Langkah   98 -> (13, 19) | aksi: eksplorasi
-Langkah   99 -> (12, 19) | aksi: eksplorasi
-Langkah  100 -> (11, 19) | aksi: eksplorasi
-Langkah  101 -> (12, 19) | aksi: eksplorasi
-Langkah  102 -> (13, 19) | aksi: eksplorasi
-Langkah  103 -> (14, 19) | aksi: eksplorasi
-Langkah  104 -> (15, 19) | aksi: eksplorasi
-Langkah  105 -> (16, 19) | aksi: eksplorasi
-Langkah  106 -> (17, 19) | aksi: eksplorasi
-Langkah  107 -> (18, 19) | aksi: eksplorasi
-Langkah  108 -> (19, 19) | aksi: eksplorasi
-Langkah  109 -> (19, 18) | aksi: eksplorasi
-Langkah  110 -> (19, 17) | aksi: eksplorasi
-Langkah  111 -> (19, 16) | aksi: eksplorasi
-Langkah  112 -> (19, 15) | aksi: eksplorasi
-Langkah  113 -> (19, 14) | aksi: eksplorasi
-Langkah  114 -> (19, 13) | aksi: ambil_item
-Langkah  115 -> (18, 13) | aksi: eksplorasi
-Langkah  116 -> (17, 13) | aksi: eksplorasi
-Langkah  117 -> (17, 14) | aksi: eksplorasi
-Langkah  118 -> (17, 15) | aksi: eksplorasi
-Langkah  119 -> (17, 16) | aksi: eksplorasi
-Langkah  120 -> (17, 17) | aksi: ambil_item
-Langkah  121 -> (16, 17) | aksi: eksplorasi
-Langkah  122 -> (15, 17) | aksi: eksplorasi
-Langkah  123 -> (15, 16) | aksi: eksplorasi
-Langkah  124 -> (15, 15) | aksi: eksplorasi
-Langkah  125 -> (15, 14) | aksi: eksplorasi
-Langkah  126 -> (15, 13) | aksi: eksplorasi
-Langkah  127 -> (14, 13) | aksi: eksplorasi
-Langkah  128 -> (13, 13) | aksi: eksplorasi
-Langkah  129 -> (13, 12) | aksi: eksplorasi
-Langkah  130 -> (13, 11) | aksi: eksplorasi
-Langkah  131 -> (14, 11) | aksi: eksplorasi
-Langkah  132 -> (15, 11) | aksi: eksplorasi
-Langkah  133 -> (16, 11) | aksi: eksplorasi
-Langkah  134 -> (17, 11) | aksi: eksplorasi
-Langkah  135 -> (18, 11) | aksi: eksplorasi
-Langkah  136 -> (19, 11) | aksi: eksplorasi
-Langkah  137 -> (19, 10) | aksi: eksplorasi
-Langkah  138 -> (19, 9) | aksi: eksplorasi
-Langkah  139 -> (19, 8) | aksi: eksplorasi
-Langkah  140 -> (19, 7) | aksi: eksplorasi
-Langkah  141 -> (19, 6) | aksi: eksplorasi
-Langkah  142 -> (19, 5) | aksi: eksplorasi
-Langkah  143 -> (18, 5) | aksi: eksplorasi
-Langkah  144 -> (17, 5) | aksi: eksplorasi
-Langkah  145 -> (17, 4) | aksi: eksplorasi
-Langkah  146 -> (17, 3) | aksi: eksplorasi
-Langkah  147 -> (16, 3) | aksi: eksplorasi
-Langkah  148 -> (15, 3) | aksi: eksplorasi
-Langkah  149 -> (14, 3) | aksi: eksplorasi
-Langkah  150 -> (13, 3) | aksi: eksplorasi
-Langkah  151 -> (13, 2) | aksi: eksplorasi
-Langkah  152 -> (13, 1) | aksi: eksplorasi
-Langkah  153 -> (12, 1) | aksi: eksplorasi
-Langkah  154 -> (11, 1) | aksi: eksplorasi
-Langkah  155 -> (10, 1) | aksi: eksplorasi
-Langkah  156 -> (9, 1) | aksi: eksplorasi
-Langkah  157 -> (9, 2) | aksi: eksplorasi
-Langkah  158 -> (9, 3) | aksi: eksplorasi
-Langkah  159 -> (10, 3) | aksi: eksplorasi
-Langkah  160 -> (11, 3) | aksi: eksplorasi
-Langkah  161 -> (11, 4) | aksi: eksplorasi
-Langkah  162 -> (11, 5) | aksi: eksplorasi
-Langkah  163 -> (10, 5) | aksi: eksplorasi
-Langkah  164 -> (9, 5) | aksi: eksplorasi
-Langkah  165 -> (9, 6) | aksi: eksplorasi
-Langkah  166 -> (9, 7) | aksi: ambil_item
-Langkah  167 -> (8, 7) | aksi: eksplorasi
-Langkah  168 -> (7, 7) | aksi: eksplorasi
-Langkah  169 -> (6, 7) | aksi: eksplorasi
-Langkah  170 -> (5, 7) | aksi: eksplorasi
-Langkah  171 -> (4, 7) | aksi: eksplorasi
-Langkah  172 -> (3, 7) | aksi: eksplorasi
-Langkah  173 -> (3, 6) | aksi: eksplorasi
-Langkah  174 -> (3, 7) | aksi: eksplorasi
-Langkah  175 -> (4, 7) | aksi: eksplorasi
-Langkah  176 -> (5, 7) | aksi: eksplorasi
-Langkah  177 -> (5, 8) | aksi: eksplorasi
-Langkah  178 -> (5, 9) | aksi: eksplorasi
-Langkah  179 -> (6, 9) | aksi: eksplorasi
-Langkah  180 -> (7, 9) | aksi: eksplorasi
-Langkah  181 -> (8, 9) | aksi: eksplorasi
-Langkah  182 -> (9, 9) | aksi: eksplorasi
-Langkah  183 -> (9, 8) | aksi: eksplorasi
-Langkah  184 -> (9, 9) | aksi: eksplorasi
-Langkah  185 -> (9, 10) | aksi: eksplorasi
-Langkah  186 -> (9, 11) | aksi: eksplorasi
-Langkah  187 -> (10, 11) | aksi: eksplorasi
-Langkah  188 -> (11, 11) | aksi: eksplorasi
-Langkah  189 -> (11, 10) | aksi: eksplorasi
-Langkah  190 -> (11, 9) | aksi: eksplorasi
-Langkah  191 -> (12, 9) | aksi: eksplorasi
-Langkah  192 -> (13, 9) | aksi: eksplorasi
-Langkah  193 -> (14, 9) | aksi: eksplorasi
-Langkah  194 -> (15, 9) | aksi: eksplorasi
-Langkah  195 -> (15, 8) | aksi: eksplorasi
-Langkah  196 -> (15, 7) | aksi: eksplorasi
-Langkah  197 -> (14, 7) | aksi: eksplorasi
-Langkah  198 -> (13, 7) | aksi: eksplorasi
-Langkah  199 -> (12, 7) | aksi: eksplorasi
-Langkah  200 -> (13, 7) | aksi: eksplorasi
-Langkah  201 -> (13, 6) | aksi: eksplorasi
-Langkah  202 -> (13, 5) | aksi: eksplorasi
-Langkah  203 -> (14, 5) | aksi: eksplorasi
-Langkah  204 -> (15, 5) | aksi: menuju_exit
+Langkah   15 -> (6, 3) | aksi: eksplorasi
+Langkah   16 -> (7, 3) | aksi: eksplorasi
+Langkah   17 -> (8, 3) | aksi: eksplorasi
+Langkah   18 -> (9, 3) | aksi: eksplorasi
+Langkah   19 -> (10, 3) | aksi: eksplorasi
+Langkah   20 -> (11, 3) | aksi: eksplorasi
+Langkah   21 -> (11, 2) | aksi: eksplorasi
+Langkah   22 -> (11, 1) | aksi: eksplorasi
+Langkah   23 -> (10, 1) | aksi: eksplorasi
+Langkah   24 -> (9, 1) | aksi: eksplorasi
+Langkah   25 -> (8, 1) | aksi: eksplorasi
+Langkah   26 -> (7, 1) | aksi: eksplorasi
+Langkah   27 -> (6, 1) | aksi: eksplorasi
+Langkah   28 -> (5, 1) | aksi: eksplorasi
+Langkah   29 -> (4, 1) | aksi: eksplorasi
+Langkah   30 -> (3, 1) | aksi: eksplorasi
+Langkah   31 -> (13, 19) | aksi: eksplorasi+teleport
+Langkah   32 -> (12, 19) | aksi: eksplorasi
+Langkah   33 -> (11, 19) | aksi: eksplorasi
+Langkah   34 -> (10, 19) | aksi: eksplorasi
+Langkah   35 -> (9, 19) | aksi: eksplorasi
+Langkah   36 -> (8, 19) | aksi: eksplorasi
+Langkah   37 -> (7, 19) | aksi: eksplorasi
+Langkah   38 -> (6, 19) | aksi: eksplorasi
+Langkah   39 -> (5, 19) | aksi: eksplorasi
+Langkah   40 -> (4, 19) | aksi: eksplorasi
+Langkah   41 -> (3, 19) | aksi: eksplorasi
+Langkah   42 -> (2, 19) | aksi: eksplorasi
+Langkah   43 -> (1, 19) | aksi: eksplorasi
+Langkah   44 -> (1, 18) | aksi: eksplorasi
+Langkah   45 -> (1, 17) | aksi: eksplorasi
+Langkah   46 -> (1, 16) | aksi: eksplorasi
+Langkah   47 -> (1, 15) | aksi: eksplorasi
+Langkah   48 -> (2, 15) | aksi: eksplorasi
+Langkah   49 -> (3, 15) | aksi: eksplorasi
+Langkah   50 -> (4, 15) | aksi: eksplorasi
+Langkah   51 -> (5, 15) | aksi: eksplorasi
+Langkah   52 -> (5, 16) | aksi: eksplorasi
+Langkah   53 -> (5, 17) | aksi: eksplorasi
+Langkah   54 -> (4, 17) | aksi: eksplorasi
+Langkah   55 -> (5, 17) | aksi: eksplorasi
+Langkah   56 -> (6, 17) | aksi: eksplorasi
+Langkah   57 -> (7, 17) | aksi: eksplorasi
+Langkah   58 -> (7, 16) | aksi: eksplorasi
+Langkah   59 -> (7, 15) | aksi: eksplorasi
+Langkah   60 -> (8, 15) | aksi: eksplorasi
+Langkah   61 -> (9, 15) | aksi: eksplorasi
+Langkah   62 -> (8, 15) | aksi: eksplorasi
+Langkah   63 -> (7, 15) | aksi: eksplorasi
+Langkah   64 -> (7, 14) | aksi: eksplorasi
+Langkah   65 -> (7, 13) | aksi: eksplorasi
+Langkah   66 -> (6, 13) | aksi: eksplorasi
+Langkah   67 -> (5, 13) | aksi: eksplorasi
+Langkah   68 -> (4, 13) | aksi: eksplorasi
+Langkah   69 -> (3, 13) | aksi: eksplorasi
+Langkah   70 -> (3, 12) | aksi: eksplorasi
+Langkah   71 -> (3, 11) | aksi: eksplorasi
+Langkah   72 -> (2, 11) | aksi: eksplorasi
+Langkah   73 -> (1, 11) | aksi: ambil_item
+Langkah   74 -> (1, 10) | aksi: eksplorasi
+Langkah   75 -> (1, 9) | aksi: eksplorasi
+Langkah   76 -> (2, 9) | aksi: eksplorasi
+Langkah   77 -> (3, 9) | aksi: ambil_item
+Langkah   78 -> (4, 9) | aksi: eksplorasi
+Langkah   79 -> (5, 9) | aksi: eksplorasi
+Langkah   80 -> (5, 10) | aksi: eksplorasi
+Langkah   81 -> (5, 11) | aksi: eksplorasi
+Langkah   82 -> (4, 11) | aksi: eksplorasi
+Langkah   83 -> (3, 11) | aksi: eksplorasi
+Langkah   84 -> (2, 11) | aksi: eksplorasi
+Langkah   85 -> (1, 11) | aksi: eksplorasi
+Langkah   86 -> (1, 12) | aksi: eksplorasi
+Langkah   87 -> (1, 13) | aksi: eksplorasi
+Langkah   88 -> (1, 14) | aksi: eksplorasi
+Langkah   89 -> (1, 13) | aksi: eksplorasi
+Langkah   90 -> (1, 12) | aksi: eksplorasi
+Langkah   91 -> (1, 11) | aksi: eksplorasi
+Langkah   92 -> (1, 10) | aksi: eksplorasi
+Langkah   93 -> (1, 9) | aksi: eksplorasi
+Langkah   94 -> (1, 8) | aksi: eksplorasi
+Langkah   95 -> (1, 7) | aksi: eksplorasi
+Langkah   96 -> (1, 6) | aksi: eksplorasi
+Langkah   97 -> (1, 5) | aksi: eksplorasi
+Langkah   98 -> (1, 6) | aksi: eksplorasi
+Langkah   99 -> (1, 7) | aksi: eksplorasi
+Langkah  100 -> (1, 8) | aksi: eksplorasi
+Langkah  101 -> (1, 9) | aksi: eksplorasi
+Langkah  102 -> (1, 10) | aksi: eksplorasi
+Langkah  103 -> (1, 11) | aksi: eksplorasi
+Langkah  104 -> (1, 12) | aksi: eksplorasi
+Langkah  105 -> (1, 13) | aksi: eksplorasi
+Langkah  106 -> (1, 14) | aksi: eksplorasi
+Langkah  107 -> (1, 15) | aksi: eksplorasi
+Langkah  108 -> (1, 16) | aksi: eksplorasi
+Langkah  109 -> (1, 17) | aksi: eksplorasi
+Langkah  110 -> (1, 18) | aksi: eksplorasi
+Langkah  111 -> (1, 19) | aksi: eksplorasi
+Langkah  112 -> (2, 19) | aksi: eksplorasi
+Langkah  113 -> (3, 19) | aksi: eksplorasi
+Langkah  114 -> (4, 19) | aksi: eksplorasi
+Langkah  115 -> (5, 19) | aksi: eksplorasi
+Langkah  116 -> (6, 19) | aksi: eksplorasi
+Langkah  117 -> (7, 19) | aksi: eksplorasi
+Langkah  118 -> (8, 19) | aksi: eksplorasi
+Langkah  119 -> (9, 19) | aksi: eksplorasi
+Langkah  120 -> (9, 18) | aksi: eksplorasi
+Langkah  121 -> (9, 17) | aksi: eksplorasi
+Langkah  122 -> (10, 17) | aksi: eksplorasi
+Langkah  123 -> (11, 17) | aksi: eksplorasi
+Langkah  124 -> (11, 16) | aksi: eksplorasi
+Langkah  125 -> (11, 15) | aksi: eksplorasi
+Langkah  126 -> (12, 15) | aksi: eksplorasi
+Langkah  127 -> (13, 15) | aksi: eksplorasi
+Langkah  128 -> (13, 16) | aksi: eksplorasi
+Langkah  129 -> (13, 17) | aksi: eksplorasi
+Langkah  130 -> (14, 17) | aksi: eksplorasi
+Langkah  131 -> (15, 17) | aksi: eksplorasi
+Langkah  132 -> (16, 17) | aksi: eksplorasi
+Langkah  133 -> (17, 17) | aksi: eksplorasi
+Langkah  134 -> (16, 17) | aksi: eksplorasi
+Langkah  135 -> (15, 17) | aksi: eksplorasi
+Langkah  136 -> (15, 18) | aksi: eksplorasi
+Langkah  137 -> (15, 19) | aksi: eksplorasi
+Langkah  138 -> (16, 19) | aksi: eksplorasi
+Langkah  139 -> (17, 19) | aksi: eksplorasi
+Langkah  140 -> (18, 19) | aksi: eksplorasi
+Langkah  141 -> (19, 19) | aksi: ambil_item
+Langkah  142 -> (19, 18) | aksi: eksplorasi
+Langkah  143 -> (19, 17) | aksi: eksplorasi
+Langkah  144 -> (19, 16) | aksi: eksplorasi
+Langkah  145 -> (19, 15) | aksi: eksplorasi
+Langkah  146 -> (18, 15) | aksi: eksplorasi
+Langkah  147 -> (17, 15) | aksi: ambil_item
+Langkah  148 -> (18, 15) | aksi: menuju_exit
+Langkah  149 -> (19, 15) | aksi: menuju_exit
+Langkah  150 -> (19, 16) | aksi: menuju_exit
+Langkah  151 -> (19, 17) | aksi: menuju_exit
+Langkah  152 -> (19, 18) | aksi: menuju_exit
+Langkah  153 -> (19, 19) | aksi: menuju_exit
+Langkah  154 -> (18, 19) | aksi: menuju_exit
+Langkah  155 -> (17, 19) | aksi: menuju_exit
+Langkah  156 -> (16, 19) | aksi: menuju_exit
+Langkah  157 -> (15, 19) | aksi: menuju_exit
+Langkah  158 -> (15, 18) | aksi: menuju_exit
+Langkah  159 -> (15, 17) | aksi: menuju_exit
+Langkah  160 -> (14, 17) | aksi: menuju_exit
+Langkah  161 -> (13, 17) | aksi: menuju_exit
+Langkah  162 -> (13, 16) | aksi: menuju_exit
+Langkah  163 -> (13, 15) | aksi: menuju_exit
+Langkah  164 -> (12, 15) | aksi: menuju_exit
+Langkah  165 -> (11, 15) | aksi: menuju_exit
+Langkah  166 -> (11, 16) | aksi: menuju_exit
+Langkah  167 -> (11, 17) | aksi: menuju_exit
+Langkah  168 -> (10, 17) | aksi: menuju_exit
+Langkah  169 -> (9, 17) | aksi: menuju_exit
+Langkah  170 -> (9, 18) | aksi: menuju_exit
+Langkah  171 -> (9, 19) | aksi: menuju_exit
+Langkah  172 -> (8, 19) | aksi: menuju_exit
+Langkah  173 -> (7, 19) | aksi: menuju_exit
+Langkah  174 -> (6, 19) | aksi: menuju_exit
+Langkah  175 -> (5, 19) | aksi: menuju_exit
+Langkah  176 -> (4, 19) | aksi: menuju_exit
+Langkah  177 -> (3, 19) | aksi: menuju_exit
+Langkah  178 -> (2, 19) | aksi: menuju_exit
+Langkah  179 -> (1, 19) | aksi: menuju_exit
+Langkah  180 -> (1, 18) | aksi: menuju_exit
+Langkah  181 -> (1, 17) | aksi: menuju_exit
+Langkah  182 -> (1, 16) | aksi: menuju_exit
+Langkah  183 -> (1, 15) | aksi: menuju_exit
+Langkah  184 -> (2, 15) | aksi: menuju_exit
+Langkah  185 -> (3, 15) | aksi: menuju_exit
+Langkah  186 -> (4, 15) | aksi: menuju_exit
+Langkah  187 -> (5, 15) | aksi: menuju_exit
+Langkah  188 -> (5, 16) | aksi: menuju_exit
+Langkah  189 -> (5, 17) | aksi: menuju_exit
+Langkah  190 -> (6, 17) | aksi: menuju_exit
+Langkah  191 -> (7, 17) | aksi: menuju_exit
+Langkah  192 -> (7, 16) | aksi: menuju_exit
+Langkah  193 -> (7, 15) | aksi: menuju_exit
+Langkah  194 -> (8, 15) | aksi: menuju_exit
+Langkah  195 -> (9, 15) | aksi: menuju_exit
 ------------------------------------------------------------
-HASIL: SUCCESS | langkah: 204 | item: 5/5 | teleport: 0
+HASIL: SUCCESS | langkah: 195 | item: 5/5 | teleport: 1
 
 Peta yang diketahui agent di akhir:
- # ####### ######### 
-#S#.......#.........#
-#.#.#####.#####.#.#.#
-#.#.#...#.....#...#.#
-#.#.###.#####.#.#.#.#
-#.#...#...#...#1#...#
-#.###.#.#.#.## ####.#
-#.....#...#...#.....#
- ######.#.###.#.###.#
-#...#.......#...#...#
-#.#.#.#####.#####.## 
-#.#...#0#....   #.#.#
-#.#####.#.####  #.#.#
-#...#...#.#...# #...#
- .#.#.#.#.#.#.#####.#
-  #.#A#...#.#.....#.#
-  #.## .###.#####.#.#
-  ....#   #.#.....#.#
-   .#.#####.#.#####.#
-    #.......#.......#
-     ####### ####### 
+ ### ############### 
+#S..#...............#
+ ##.#####.#.###.###.#
+#0#.....#.#...#.#.#.#
+#.#####.#.#.#.#.#.#.#
+#.#.....#...#.#...#.#
+#.#.#### ####.###.#.#
+#.#.#       #.....#.#
+#.#.#        ##.###.#
+#.#.#         #A#...#
+#.#.#          ##.#.#
+#...#         #...#.#
+ .##          #.###.#
+              #...#0#
+               ##.## 
+                #...#
+               .#.#.#
+              #.#.#.#
+              #.###.#
+              ......#
+               ##### 
